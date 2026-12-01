@@ -1,5 +1,5 @@
 # -*- mode: snippet -*-
 # name: Cloze flashcard
-# key: c
+# key: cl
 # --
 C: $1 [$2] $0.
